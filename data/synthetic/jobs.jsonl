@@ -1,0 +1,60 @@
+{"created_at":"2026-09-18T02:02:34Z","job_id":"JOB-0001","preferred_skills":["NLP","Deep Learning","TensorFlow"],"required_skills":["FastAPI","Django"],"title":"Full Stack Developer"}
+{"created_at":"2026-07-08T06:42:30Z","job_id":"JOB-0002","preferred_skills":["Python"],"required_skills":["MongoDB","CSS","C++","PyTorch"],"title":"Data Scientist"}
+{"created_at":"2026-10-21T18:48:06Z","job_id":"JOB-0003","preferred_skills":["Git","React","SQL"],"required_skills":["Java","MySQL"],"title":"Backend Developer"}
+{"created_at":"2026-09-26T00:56:33Z","job_id":"JOB-0004","preferred_skills":["MongoDB","Pandas"],"required_skills":["LangChain","Deep Learning"],"title":"Python Developer"}
+{"created_at":"2026-08-22T21:02:38Z","job_id":"JOB-0005","preferred_skills":["Deep Learning","Docker","MySQL"],"required_skills":["FastAPI","React","NumPy"],"title":"Machine Learning Engineer"}
+{"created_at":"2026-10-19T20:36:47Z","job_id":"JOB-0006","preferred_skills":["Python"],"required_skills":["PyTorch","React","C++","JavaScript"],"title":"Data Scientist"}
+{"created_at":"2026-07-23T15:53:20Z","job_id":"JOB-0007","preferred_skills":["Deep Learning","Django","TensorFlow"],"required_skills":["PyTorch","Java","Flask","NodeJS","NumPy"],"title":"NLP Engineer"}
+{"created_at":"2026-07-31T05:11:22Z","job_id":"JOB-0008","preferred_skills":["NodeJS"],"required_skills":["FastAPI","Docker","Django"],"title":"AI Engineer"}
+{"created_at":"2026-08-13T16:17:20Z","job_id":"JOB-0009","preferred_skills":["Git","Java","Flask"],"required_skills":["Deep Learning","HTML"],"title":"AI Engineer"}
+{"created_at":"2026-09-03T08:23:07Z","job_id":"JOB-0010","preferred_skills":["NLP"],"required_skills":["NumPy","Git"],"title":"Frontend Developer"}
+{"created_at":"2026-08-26T16:59:23Z","job_id":"JOB-0011","preferred_skills":["MySQL","Pandas","Java"],"required_skills":["HTML","FastAPI","C++"],"title":"Data Analyst"}
+{"created_at":"2026-10-14T01:46:04Z","job_id":"JOB-0012","preferred_skills":["NumPy","React"],"required_skills":["SQL","Docker","CSS","Flask","Pandas"],"title":"Data Scientist"}
+{"created_at":"2026-08-18T17:25:17Z","job_id":"JOB-0013","preferred_skills":["Flask","LangChain"],"required_skills":["Machine Learning","Node.js","Python","SQL"],"title":"Full Stack Developer"}
+{"created_at":"2026-09-03T15:51:25Z","job_id":"JOB-0014","preferred_skills":["TensorFlow"],"required_skills":["CSS","NumPy","SQL","NLP"],"title":"Software Engineer"}
+{"created_at":"2026-12-09T17:53:44Z","job_id":"JOB-0015","preferred_skills":["NumPy","Java"],"required_skills":["PyTorch","C++","Node.js","HTML"],"title":"Backend Developer"}
+{"created_at":"2026-10-26T15:35:34Z","job_id":"JOB-0016","preferred_skills":["Pandas","Java","Python"],"required_skills":["NodeJS","Django","NumPy"],"title":"NLP Engineer"}
+{"created_at":"2026-08-15T14:33:36Z","job_id":"JOB-0017","preferred_skills":["HTML","NodeJS","JavaScript"],"required_skills":["Git","MongoDB"],"title":"NLP Engineer"}
+{"created_at":"2026-10-01T07:24:11Z","job_id":"JOB-0018","preferred_skills":["Pandas","Machine Learning","Node.js"],"required_skills":["LangChain","React","MySQL","MongoDB","FastAPI"],"title":"Software Engineer"}
+{"created_at":"2026-12-07T15:52:54Z","job_id":"JOB-0019","preferred_skills":["Python","NumPy"],"required_skills":["MySQL","TensorFlow"],"title":"Data Analyst"}
+{"created_at":"2026-11-15T21:38:05Z","job_id":"JOB-0020","preferred_skills":["FastAPI","CSS","LangChain"],"required_skills":["React","Deep Learning","Node.js"],"title":"Machine Learning Engineer"}
+{"created_at":"2026-07-04T07:30:06Z","job_id":"JOB-0021","preferred_skills":["MySQL","Deep Learning"],"required_skills":["JavaScript","FastAPI","LangChain","NLP","Java"],"title":"Data Analyst"}
+{"created_at":"2026-07-16T01:03:48Z","job_id":"JOB-0022","preferred_skills":["PyTorch","JavaScript","NumPy"],"required_skills":["MySQL","MongoDB","NLP"],"title":"Frontend Developer"}
+{"created_at":"2026-10-30T20:46:08Z","job_id":"JOB-0023","preferred_skills":["Deep Learning","LangChain","Machine Learning"],"required_skills":["Django","Git","PyTorch","Node.js"],"title":"Data Scientist"}
+{"created_at":"2026-12-01T16:35:57Z","job_id":"JOB-0024","preferred_skills":["FastAPI","Git","Deep Learning"],"required_skills":["Django","MongoDB"],"title":"Frontend Developer"}
+{"created_at":"2026-08-09T15:50:04Z","job_id":"JOB-0025","preferred_skills":["Node.js","PyTorch"],"required_skills":["NLP","Docker","Python","TensorFlow"],"title":"Machine Learning Engineer"}
+{"created_at":"2026-09-04T08:04:52Z","job_id":"JOB-0026","preferred_skills":["NodeJS","React","Node.js"],"required_skills":["HTML","Django"],"title":"Machine Learning Engineer"}
+{"created_at":"2026-09-27T00:24:01Z","job_id":"JOB-0027","preferred_skills":["MySQL","C++","PyTorch"],"required_skills":["FastAPI","Machine Learning"],"title":"Software Engineer"}
+{"created_at":"2026-10-15T08:38:27Z","job_id":"JOB-0028","preferred_skills":["Python","Django","JavaScript"],"required_skills":["Node.js","HTML","Machine Learning"],"title":"Machine Learning Engineer"}
+{"created_at":"2026-07-06T20:34:07Z","job_id":"JOB-0029","preferred_skills":["CSS"],"required_skills":["HTML","TensorFlow","JavaScript"],"title":"Machine Learning Engineer"}
+{"created_at":"2026-12-13T14:08:54Z","job_id":"JOB-0030","preferred_skills":["Pandas","CSS"],"required_skills":["Node.js","TensorFlow","MongoDB"],"title":"Python Developer"}
+{"created_at":"2026-08-07T14:18:34Z","job_id":"JOB-0031","preferred_skills":["Git"],"required_skills":["NodeJS","Deep Learning","Docker","NLP"],"title":"Machine Learning Engineer"}
+{"created_at":"2026-12-22T02:28:17Z","job_id":"JOB-0032","preferred_skills":["HTML","SQL","FastAPI"],"required_skills":["React","Git","LangChain","Node.js","Docker"],"title":"Frontend Developer"}
+{"created_at":"2026-12-09T21:59:15Z","job_id":"JOB-0033","preferred_skills":["Node.js","Python","Flask"],"required_skills":["Git","Java","FastAPI","MongoDB","React"],"title":"NLP Engineer"}
+{"created_at":"2026-11-19T02:21:34Z","job_id":"JOB-0034","preferred_skills":["Pandas"],"required_skills":["Docker","C++","Node.js","NLP","JavaScript"],"title":"NLP Engineer"}
+{"created_at":"2026-10-08T17:15:17Z","job_id":"JOB-0035","preferred_skills":["React"],"required_skills":["NLP","CSS"],"title":"Data Scientist"}
+{"created_at":"2026-11-08T11:15:04Z","job_id":"JOB-0036","preferred_skills":["PyTorch","Deep Learning","MySQL"],"required_skills":["HTML","Machine Learning"],"title":"Python Developer"}
+{"created_at":"2026-09-16T14:55:27Z","job_id":"JOB-0037","preferred_skills":["Pandas"],"required_skills":["NLP","LangChain","MongoDB","MySQL","Git"],"title":"AI Engineer"}
+{"created_at":"2026-12-13T06:01:37Z","job_id":"JOB-0038","preferred_skills":["Java","SQL"],"required_skills":["NLP","LangChain","FastAPI"],"title":"Data Scientist"}
+{"created_at":"2026-06-27T09:31:36Z","job_id":"JOB-0039","preferred_skills":["Docker","React"],"required_skills":["NodeJS","Python","Pandas","NumPy","Git"],"title":"NLP Engineer"}
+{"created_at":"2026-08-14T06:00:51Z","job_id":"JOB-0040","preferred_skills":["C++","React","PyTorch"],"required_skills":["NodeJS","Pandas","SQL","Machine Learning","MySQL"],"title":"Data Scientist"}
+{"created_at":"2026-10-11T04:59:43Z","job_id":"JOB-0041","preferred_skills":["Django","Deep Learning","NodeJS"],"required_skills":["Machine Learning","Git","MySQL","Docker"],"title":"Full Stack Developer"}
+{"created_at":"2026-11-23T08:00:28Z","job_id":"JOB-0042","preferred_skills":["NumPy"],"required_skills":["MySQL","PyTorch","NLP","Django","Flask"],"title":"Frontend Developer"}
+{"created_at":"2026-10-02T17:03:09Z","job_id":"JOB-0043","preferred_skills":["PyTorch","Django","Node.js"],"required_skills":["React","CSS","C++","NumPy","FastAPI"],"title":"Data Analyst"}
+{"created_at":"2026-11-29T04:37:58Z","job_id":"JOB-0044","preferred_skills":["NodeJS","Machine Learning"],"required_skills":["PyTorch","Docker","Pandas","CSS","JavaScript"],"title":"Python Developer"}
+{"created_at":"2026-07-08T10:38:11Z","job_id":"JOB-0045","preferred_skills":["Machine Learning"],"required_skills":["NLP","Docker"],"title":"AI Engineer"}
+{"created_at":"2026-10-23T05:17:13Z","job_id":"JOB-0046","preferred_skills":["NLP"],"required_skills":["MySQL","Java","Docker","JavaScript"],"title":"Full Stack Developer"}
+{"created_at":"2026-08-04T04:01:25Z","job_id":"JOB-0047","preferred_skills":["NumPy","PyTorch","TensorFlow"],"required_skills":["Docker","JavaScript","LangChain","Node.js"],"title":"Python Developer"}
+{"created_at":"2026-07-28T21:50:51Z","job_id":"JOB-0048","preferred_skills":["Django"],"required_skills":["JavaScript","Docker","TensorFlow","Pandas"],"title":"Data Scientist"}
+{"created_at":"2026-08-18T13:57:32Z","job_id":"JOB-0049","preferred_skills":["Python","Node.js"],"required_skills":["FastAPI","HTML"],"title":"AI Engineer"}
+{"created_at":"2026-10-10T17:17:14Z","job_id":"JOB-0050","preferred_skills":["Python","Java"],"required_skills":["CSS","MongoDB","Git","NodeJS","TensorFlow"],"title":"AI Engineer"}
+{"created_at":"2026-09-12T10:34:24Z","job_id":"JOB-0051","preferred_skills":["FastAPI","NumPy","NodeJS"],"required_skills":["PyTorch","Git","MySQL","Django"],"title":"Software Engineer"}
+{"created_at":"2026-07-10T01:20:35Z","job_id":"JOB-0052","preferred_skills":["Git","C++"],"required_skills":["Node.js","Machine Learning"],"title":"NLP Engineer"}
+{"created_at":"2026-09-07T05:19:17Z","job_id":"JOB-0053","preferred_skills":["Pandas","SQL"],"required_skills":["C++","TensorFlow","Django","PyTorch"],"title":"Software Engineer"}
+{"created_at":"2026-07-18T13:50:58Z","job_id":"JOB-0054","preferred_skills":["Python"],"required_skills":["LangChain","SQL","Deep Learning","CSS","Git"],"title":"Software Engineer"}
+{"created_at":"2026-09-14T02:02:39Z","job_id":"JOB-0055","preferred_skills":["Django"],"required_skills":["MongoDB","HTML","FastAPI","CSS"],"title":"Frontend Developer"}
+{"created_at":"2026-11-03T19:39:35Z","job_id":"JOB-0056","preferred_skills":["Flask","MySQL","C++"],"required_skills":["PyTorch","Python","Pandas","Django"],"title":"Full Stack Developer"}
+{"created_at":"2026-12-16T15:48:56Z","job_id":"JOB-0057","preferred_skills":["Machine Learning"],"required_skills":["PyTorch","Node.js","NLP","SQL"],"title":"Data Analyst"}
+{"created_at":"2026-11-15T19:20:52Z","job_id":"JOB-0058","preferred_skills":["FastAPI"],"required_skills":["NumPy","CSS","NodeJS","NLP"],"title":"Data Analyst"}
+{"created_at":"2026-07-19T06:40:27Z","job_id":"JOB-0059","preferred_skills":["Machine Learning","React"],"required_skills":["NodeJS","FastAPI","Docker"],"title":"AI Engineer"}
+{"created_at":"2026-12-07T16:00:56Z","job_id":"JOB-0060","preferred_skills":["HTML","Python","Git"],"required_skills":["CSS","NLP"],"title":"Python Developer"}
